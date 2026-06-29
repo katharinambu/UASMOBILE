@@ -1,0 +1,100 @@
+export const mahasiswaData = {
+  nama: 'Budi Santoso',
+  npm: '2021010001',
+  prodi: 'Teknik Informatika',
+  fakultas: 'Fakultas Teknik',
+  angkatan: '2021',
+  semester: '7',
+  ipk: '3.75',
+  email: 'budi.santoso@student.univ.ac.id',
+  foto: null,
+};
+
+export const jadwalKuliah = [
+  {
+    id: '1',
+    mataKuliah: 'Pemrograman Berbasis Platform Mobile',
+    kode: 'TI-401',
+    dosen: 'Dr. Ahmad Fauzi, M.Kom',
+    ruang: 'Lab Komputer 3',
+    hari: 'Senin',
+    jam: '08:00 - 10:30',
+    sks: 3,
+  },
+  {
+    id: '2',
+    mataKuliah: 'Kecerdasan Buatan',
+    kode: 'TI-402',
+    dosen: 'Prof. Siti Rahayu, Ph.D',
+    ruang: 'Ruang 2.4',
+    hari: 'Selasa',
+    jam: '10:00 - 12:30',
+    sks: 3,
+  },
+  {
+    id: '3',
+    mataKuliah: 'Keamanan Sistem Informasi',
+    kode: 'TI-403',
+    dosen: 'Ir. Budi Prakoso, M.T',
+    ruang: 'Ruang 1.2',
+    hari: 'Rabu',
+    jam: '13:00 - 15:30',
+    sks: 3,
+  },
+  {
+    id: '4',
+    mataKuliah: 'Basis Data Lanjut',
+    kode: 'TI-404',
+    dosen: 'Dr. Dewi Anggraini, M.Sc',
+    ruang: 'Lab Komputer 1',
+    hari: 'Kamis',
+    jam: '08:00 - 10:30',
+    sks: 3,
+  },
+  {
+    id: '5',
+    mataKuliah: 'Skripsi',
+    kode: 'TI-405',
+    dosen: 'Dr. Ahmad Fauzi, M.Kom',
+    ruang: 'Ruang Dosen',
+    hari: "Jum'at",
+    jam: '09:00 - 11:30',
+    sks: 6,
+  },
+];
+
+export const nilaiMataKuliah = [
+  { id: '1', mataKuliah: 'Algoritma & Pemrograman', kode: 'TI-201', sks: 3, nilai: 'A', bobot: 4.0, semester: 1 },
+  { id: '2', mataKuliah: 'Matematika Diskrit', kode: 'TI-202', sks: 3, nilai: 'A-', bobot: 3.7, semester: 1 },
+  { id: '3', mataKuliah: 'Jaringan Komputer', kode: 'TI-301', sks: 3, nilai: 'B+', bobot: 3.3, semester: 3 },
+  { id: '4', mataKuliah: 'Rekayasa Perangkat Lunak', kode: 'TI-302', sks: 3, nilai: 'A', bobot: 4.0, semester: 3 },
+  { id: '5', mataKuliah: 'Pemrograman Web', kode: 'TI-303', sks: 3, nilai: 'A-', bobot: 3.7, semester: 3 },
+  { id: '6', mataKuliah: 'Sistem Operasi', kode: 'TI-304', sks: 3, nilai: 'B+', bobot: 3.3, semester: 4 },
+];
+
+export const pengumuman = [
+  {
+    id: '1',
+    judul: 'Ujian Akhir Semester Ganjil 2024/2025',
+    isi: 'Ujian Akhir Semester akan dilaksanakan pada tanggal 15-26 Januari 2025. Mahasiswa wajib membawa kartu ujian yang telah ditanda tangani oleh dosen wali.',
+    tanggal: '10 Jan 2025',
+    kategori: 'Akademik',
+    penting: true,
+  },
+  {
+    id: '2',
+    judul: 'Pendaftaran KKN Gelombang 2',
+    isi: 'Pendaftaran KKN Gelombang 2 dibuka mulai tanggal 5 Januari 2025. Mahasiswa yang ingin mendaftar dapat menghubungi LPPM atau mendaftar melalui SIAKAD.',
+    tanggal: '5 Jan 2025',
+    kategori: 'KKN',
+    penting: false,
+  },
+  {
+    id: '3',
+    judul: 'Seminar Nasional Teknologi Informasi 2025',
+    isi: 'Fakultas Teknik mengundang seluruh mahasiswa untuk berpartisipasi dalam Seminar Nasional TI 2025 yang akan diselenggarakan pada 20 Februari 2025.',
+    tanggal: '3 Jan 2025',
+    kategori: 'Event',
+    penting: false,
+  },
+];
